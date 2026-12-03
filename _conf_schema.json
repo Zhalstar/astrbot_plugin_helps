@@ -3,6 +3,8 @@
     "description": "黑名单插件 ID",
     "hint": "屏蔽不想展示、导致问题的插件菜单 (使用 name 字段)",
     "type": "list",
+    "_special": "select_plugin_set",
+    "selection_only": true,
     "default": []
   },
   "ppi": {
